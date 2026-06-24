@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Formations | YALCO — Building Africa</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Work+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<style>
+  .stub-section {
+    min-height: 70vh;
+    display: flex;
+    align-items: center;
+    padding-top: 9rem;
+  }
+  .stub-content {
+    max-width: 640px;
+  }
+  .stub-contact {
+    margin-top: var(--space-lg);
+    display: grid;
+    gap: 0.6rem;
+  }
+  .stub-contact a {
+    color: var(--orange-light);
+  }
+</style>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container nav-wrap">
+    <a href="index.html" class="nav-logo" aria-label="YALCO — Building Africa, accueil">
+      <img src="assets/logo.jpeg" alt="Logo YALCO Building Africa">
+    </a>
+
+    <nav class="nav-links" aria-label="Navigation principale">
+      <a href="index.html" data-lang="fr">Accueil</a>
+      <a href="index.html" data-lang="en">Home</a>
+      <a href="about.html" data-lang="fr">À propos</a>
+      <a href="about.html" data-lang="en">About</a>
+      <a href="formations.html" class="active" data-lang="fr">Formations</a>
+      <a href="formations.html" class="active" data-lang="en">Training</a>
+      <a href="manpower.html" data-lang="fr">Manpower</a>
+      <a href="manpower.html" data-lang="en">Manpower</a>
+      <a href="contact.html" data-lang="fr">Contact</a>
+      <a href="contact.html" data-lang="en">Contact</a>
+    </nav>
+
+    <div class="nav-actions">
+      <div class="lang-switch" role="group" aria-label="Choix de la langue">
+        <button type="button" data-setlang="fr" class="active">FR</button>
+        <button type="button" data-setlang="en">EN</button>
+      </div>
+      <a href="contact.html" class="btn btn-primary nav-cta">
+        <span data-lang="fr">Nous contacter</span>
+        <span data-lang="en">Contact us</span>
+      </a>
+      <button class="nav-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<div class="menu-backdrop"></div>
+<nav class="mobile-menu" aria-label="Menu mobile">
+  <a href="index.html" data-lang="fr">Accueil</a>
+  <a href="index.html" data-lang="en">Home</a>
+  <a href="about.html" data-lang="fr">À propos</a>
+  <a href="about.html" data-lang="en">About</a>
+  <a href="formations.html" data-lang="fr">Formations</a>
+  <a href="formations.html" data-lang="en">Training</a>
+  <a href="manpower.html" data-lang="fr">Manpower Solutions</a>
+  <a href="manpower.html" data-lang="en">Manpower Solutions</a>
+  <a href="contact.html" data-lang="fr">Contact</a>
+  <a href="contact.html" data-lang="en">Contact</a>
+  <a href="contact.html" class="btn btn-primary">
+    <span data-lang="fr">Nous contacter</span>
+    <span data-lang="en">Contact us</span>
+  </a>
+</nav>
+
+<section class="stub-section">
+  <div class="container stub-content">
+    <span class="eyebrow">
+      <span data-lang="fr">Formations</span>
+      <span data-lang="en">Training</span>
+    </span>
+    <h1 class="section-title">
+      <span data-lang="fr">Cette page arrive bientôt</span>
+      <span data-lang="en">This page is coming soon</span>
+    </h1>
+    <p class="section-lede">
+      <span data-lang="fr">La page « Formations » présentera en détail nos six pôles : Industrie & Technique, Pétrole/Gaz & Offshore, Ingénierie & Numérique, Langues, Management & Entrepreneuriat, et Manpower Solutions.</span>
+      <span data-lang="en">The “Training” page will present our six divisions in detail: Industrial & Technical, Oil/Gas & Offshore, Engineering & Digital, Languages, Management & Entrepreneurship, and Manpower Solutions.</span>
+    </p>
+    <div class="stub-contact">
+      <a href="mailto:yalcobuildingafrica@gmail.com">yalcobuildingafrica@gmail.com</a>
+      <a href="tel:+24206431685">+242 06 431 68 50</a>
+    </div>
+    <a href="index.html" class="btn btn-primary" style="margin-top: var(--space-lg);">
+      <span data-lang="fr">Retour à l'accueil</span>
+      <span data-lang="en">Back to home</span>
+      <span class="btn-arrow">→</span>
+    </a>
+  </div>
+</section>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-about">
+        <div class="footer-logo">
+          <img src="assets/logo.jpeg" alt="Logo YALCO Building Africa">
+        </div>
+        <p data-lang="fr">Centre de formation professionnelle et technique à Pointe-Noire, au service de l'industrie et de la jeunesse africaine depuis 2009.</p>
+        <p data-lang="en">Professional and technical training institute in Pointe-Noire, serving industry and African youth since 2009.</p>
+      </div>
+      <div class="footer-col">
+        <h4 data-lang="fr">Navigation</h4>
+        <h4 data-lang="en">Navigation</h4>
+        <ul>
+          <li><a href="about.html" data-lang="fr">À propos</a><a href="about.html" data-lang="en">About</a></li>
+          <li><a href="formations.html" data-lang="fr">Formations</a><a href="formations.html" data-lang="en">Training</a></li>
+          <li><a href="manpower.html" data-lang="fr">Manpower Solutions</a><a href="manpower.html" data-lang="en">Manpower Solutions</a></li>
+          <li><a href="contact.html" data-lang="fr">Contact</a><a href="contact.html" data-lang="en">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4 data-lang="fr">Contact</h4>
+        <h4 data-lang="en">Contact</h4>
+        <ul>
+          <li><p data-lang="fr">Avenue Tchystère Tchicaya, face au Gymnase, Pointe-Noire</p><p data-lang="en">Tchystère Tchicaya Avenue, opposite the Gymnasium, Pointe-Noire</p></li>
+          <li><a href="tel:+24206431685">+242 06 431 68 50</a></li>
+          <li><a href="tel:+24206430934">+242 06 430 99 34</a></li>
+          <li><a href="mailto:yalcobuildingafrica@gmail.com">yalcobuildingafrica@gmail.com</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span data-lang="fr">© 2026 YALCO – Building Africa. Tous droits réservés.</span>
+      <span data-lang="en">© 2026 YALCO – Building Africa. All rights reserved.</span>
+      <span data-lang="fr">Construire aujourd'hui l'Afrique de demain.</span>
+      <span data-lang="en">Building today the Africa of tomorrow.</span>
+    </div>
+  </div>
+</footer>
+
+<script src="main.js"></script>
+</body>
+</html>
